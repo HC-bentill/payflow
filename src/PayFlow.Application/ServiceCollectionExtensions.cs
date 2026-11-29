@@ -1,7 +1,7 @@
 using FluentValidation;
 using MediatR;
-using PayFlow.Application.Common.Behaviours;
 using Microsoft.Extensions.DependencyInjection;
+using PayFlow.Application.Common.Behaviours;
 
 namespace PayFlow.Application;
 
